@@ -29,10 +29,10 @@ A API recebe essa requisição e requisita ao Banco de Dados se existe aquele UU
 
 JSON: { "detail": "O Token não existe" }
 
-#### **4. Dependências Externas**
+### **4. Dependências Externas**
 A API possui uma conexão com um Banco de Dados (Postgresql), que guarda os UUID dos aparelhos IoT.
 
-**5. Responsável pelo Serviço:**
+### **5. Responsável pelo Serviço:**
 Equipe AIC do Projeto de Extensão da faculdade de ADS do Instituto Federal de São Paulo - campus Pirituba.
 
 ### **6. Procedimentos Básicos de Operação**
