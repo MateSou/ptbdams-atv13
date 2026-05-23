@@ -1,0 +1,11 @@
+services:
+  api-iot:
+    image: qr-code
+    container_name: api-qrcode-container
+    network_mode: "host"
+    env_file:
+      - SENHAMYSQL.env  
+    volumes:
+      - .:/app
+    restart: always
+    # Isso ajuda a garantir que o código novo seja carregado
